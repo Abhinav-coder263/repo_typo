@@ -1,1 +1,1 @@
-# repo_typo
+# repo_type
